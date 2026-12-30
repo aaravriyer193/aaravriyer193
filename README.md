@@ -1,32 +1,15 @@
 # Hi, I'm Aarav
 
-![Profile Views](https://komarev.com/ghpvc/?username=aaravriyer193&style=flat)
-[![Website](https://img.shields.io/badge/Portfolio-walnutlabs.in-blue?style=flat)](https://walnutlabs.in)
-[![Email](https://img.shields.io/badge/Email-Let's_Talk-blue?style=flat)](mailto:aaravriyer@gmail.com)
+I build AI agents and the systems behind them. Portfolio: [walnutlabs.in](https://walnutlabs.in)
 
-I'm a high school student who spends most of my free time writing code. I think you might enjoy getting to know me.
+I don't really do the "AI-generated profile" thing, so here's the plain version: I like building things, and I'd rather ship a small working project than post about one. Mostly I make AI tools, study apps and little utilities.
 
-I really love Python. If I need to build a backend or get a server running, I almost always reach for FastAPI. I just love how clean it is and how quickly I can turn an idea into something that actually works. 
+## Projects
 
-Beyond Python, I spend a lot of time figuring out how the web works. I like building full-stack apps, playing around with AI models, and learning how to make different systems talk to each other without crashing. 
+- **Fulminare**: an AI agent that gets work done for non-technical people.
+- **Umbr**: a free AI college counsellor with memory. Essays, CV, mock admissions and opportunities under one agent.
+- **Deburr**: a Claude Code plugin that catches clipped, overlapping and squashed UI and fixes it in the same turn.
+- **FinFluent-App**: a personal finance app.
+- **pluma**, **NowNoted**, **Windy**, **Buck**, **Rally**: smaller builds, all on my GitHub.
 
-When I'm not dealing with schoolwork, I'm usually sitting at my computer, either learning a new framework or trying to fix a bug I just created. Right now, I'm trying to wrap my head around some lower-level languages like Rust and C, just to see how things work under the hood.
-
-By the way, claude code is amazing, and I did not at all farm the profile views counter.
-
-I'm always learning and always building, now with AI
-
-### What I use the most:
-
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat&logo=fastapi&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-007ACC?style=flat&logo=typescript&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?style=flat&logo=react&logoColor=61DAFB)
-![Node.js](https://img.shields.io/badge/Node.js-43853D?style=flat&logo=node.js&logoColor=white)
-![C++](https://img.shields.io/badge/C++-00599C?style=flat&logo=c%2B%2B&logoColor=white)
-![Claude Code](https://img.shields.io/badge/Claude_Code-D97757?style=flat&logo=anthropic&logoColor=white)
-
-### Let's connect:
-* **Site:** [walnutlabs.in](https://walnutlabs.in)
-* **GitHub:** [github.com/aaravriyer193](https://github.com/aaravriyer193)
-* **HuggingFace:** [aaravriyer193](https://huggingface.co/aaravriyer193)
+The full list is on the Repositories tab. Feel free to open an issue or get in touch through the portfolio.
